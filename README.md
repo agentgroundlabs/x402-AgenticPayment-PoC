@@ -3,7 +3,8 @@
 A standalone Express API protected with the official Coinbase x402 SDK and CDP Facilitator.
 
 - Live demo: https://x402-demo-production-19f3.up.railway.app/
-- Repository: https://github.com/junghoonwoo-stack/x402-AgenticPayment-PoC
+- Repository: https://github.com/agentgroundlabs/x402-AgenticPayment-PoC
+- Contact: agentgroundlabs@gmail.com
 
 - `GET /`: free Korean guide with the price, API URL, and an Agent purchase prompt.
 - `GET /demo`: Base mainnet (`eip155:8453`), exact `$0.01` price / atomic amount `10000` (Base USDC), seller `0x711affb5dBc344b7D7BeB54a9870824bc3eB7F5d`.
@@ -42,7 +43,7 @@ The Permit2 path can require a one-time USDC approval transaction. The buyer may
 이 프로젝트는 Coinbase의 공식 x402 SDK와 CDP Facilitator를 사용해 결제 기능을 적용한 독립형 Express API 데모입니다.
 
 - 라이브 데모: https://x402-demo-production-19f3.up.railway.app/
-- GitHub 저장소: https://github.com/junghoonwoo-stack/x402-AgenticPayment-PoC
+- GitHub 저장소: https://github.com/agentgroundlabs/x402-AgenticPayment-PoC
 
 - `GET /`: 가격, API 주소, 에이전트 구매용 프롬프트를 안내하는 무료 한국어 페이지입니다.
 - `GET /demo`: Base 메인넷(`eip155:8453`)에서 정확히 `$0.01`, 즉 Base USDC 최소 단위 `10000`을 결제하도록 요구합니다. 판매자 주소는 `0x711affb5dBc344b7D7BeB54a9870824bc3eB7F5d`입니다.
